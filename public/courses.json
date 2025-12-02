@@ -1,0 +1,35 @@
+[
+  {
+    "title": "DevOps With AWS",
+    "rating": 5,
+    "start": "12 Aug 2025",
+    "faculty": "Mr. Veera Babu",
+    "duration": "3 Months",
+    "image": "web.png"
+  },
+
+  {
+    "title": "Fullstack Data Science & AI",
+    "rating": 5,
+    "start": "12 Aug 2025",
+    "faculty": "Mr. Daniel",
+    "duration": "4 Months",
+    "image": "Data_sci.png"
+  },
+  {
+    "title": "Fullstack Java",
+    "rating": 5,
+    "start": "12 Aug 2025",
+    "faculty": "Mr. Ravi",
+    "duration": "8 Months",
+    "image": "java.png"
+  },
+  {
+    "title": "Fullstack Python",
+    "rating": 5,
+    "start": "12 Aug 2025",
+    "faculty": "Mr. Raj",
+    "duration": "8 Months",
+    "image": "python.png"
+  }
+]
